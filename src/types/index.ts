@@ -7,15 +7,15 @@ export type FireType =
   | 'coast-traditional';
 
 export interface QuestionnaireAnswers {
-  q1: string; // age range
-  q2: string; // target retirement age
-  q3: string; // post-retirement lifestyle
-  q4: string; // accept part-time work
-  q5: string; // savings rate
-  q6: string; // current assets
-  q7: string; // years to retirement
-  q8: string; // priority: freedom vs lifestyle
-  q9: string; // risk tolerance
+  q1: string;  // age range
+  q2: string;  // target retirement age
+  q3: string;  // expected monthly spend in retirement
+  q4: string;  // job satisfaction
+  q5: string;  // post-retirement work willingness
+  q6: string;  // annual income
+  q7: string;  // monthly savings
+  q8: string;  // current investable assets
+  q9: string;  // risk tolerance
   q10: string; // biggest obstacle
 }
 
@@ -72,4 +72,4 @@ export interface SensitivityRow {
   plus20: number | null;
 }
 
-export type AppStage = 'questionnaire' | 'result' | 'calculator';
+export type AppStage = 'landing' | 'questionnaire' | 'result' | 'calculator';
